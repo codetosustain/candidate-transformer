@@ -1,0 +1,13 @@
+﻿target/classes/
+target/dependency/
+target/fat_build/
+target/manifest/
+target/maven-status/
+target/generated-sources/
+target/maven-archiver/
+*.class
+.idea/
+*.iml
+.DS_Store
+__pycache__/
+*.pyc

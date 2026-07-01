@@ -1,0 +1,13 @@
+{
+  "name": "Jane Doe",
+  "headline": "Software Engineer at Google",
+  "location": "Bangalore, India",
+  "profileUrl": "https://linkedin.com/in/janedoe",
+  "experience": [
+    { "company": "Google", "title": "Software Engineer", "start": "2022-01", "end": "present" },
+    { "company": "Microsoft", "title": "Intern", "start": "2021-05", "end": "2021-08" }
+  ],
+  "education": [
+    { "institution": "IIT Delhi", "degree": "B.Tech", "field": "Computer Science", "endYear": "2022" }
+  ]
+}

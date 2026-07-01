@@ -1,0 +1,66 @@
+{
+  "full_name" : "Jane Doe",
+  "primary_email" : "jane.doe@gmail.com",
+  "phone" : "+919876543210",
+  "headline" : "Software Engineer",
+  "location" : {
+    "country" : "IN",
+    "city" : "Bangalore",
+    "region" : null
+  },
+  "skills" : null,
+  "experience" : [ {
+    "summary" : "",
+    "start" : "2022-01",
+    "company" : "Google",
+    "end" : null,
+    "title" : "Software Engineer"
+  }, {
+    "summary" : "",
+    "start" : "2021-05",
+    "company" : "Microsoft",
+    "end" : "2021-08",
+    "title" : "Intern"
+  } ],
+  "education" : [ {
+    "institution" : "IIT Delhi",
+    "field" : "Computer Science",
+    "degree" : "B.Tech",
+    "end_year" : "2022"
+  } ],
+  "years_experience" : 5.0,
+  "provenance" : [ {
+    "field" : "full_name",
+    "method" : "direct_field",
+    "source" : "csv"
+  }, {
+    "field" : "headline",
+    "method" : "direct_field",
+    "source" : "csv"
+  }, {
+    "field" : "emails",
+    "method" : "union_dedup",
+    "source" : "csv"
+  }, {
+    "field" : "phones",
+    "method" : "union_normalized_e164",
+    "source" : "csv"
+  }, {
+    "field" : "location",
+    "method" : "normalized_parse",
+    "source" : "linkedin"
+  }, {
+    "field" : "links",
+    "method" : "collected",
+    "source" : "csv"
+  }, {
+    "field" : "experience",
+    "method" : "union_normalized_dates_deduped",
+    "source" : "csv"
+  }, {
+    "field" : "education",
+    "method" : "union",
+    "source" : "csv"
+  } ],
+  "overall_confidence" : 0.625
+}
